@@ -2807,10 +2807,10 @@ interpret@^3.1.1:
   resolved "https://registry.npmjs.org/interpret/-/interpret-3.1.1.tgz"
   integrity sha512-6xwYfHbajpoF0xLW+iwLkhwgvLoZDfjYfoFNu8ftMoXINzwuymNLd9u/KmwtdT2GbR+/Cz66otEGEVVUHX9QLQ==
 
-intl-tel-input@29.5.11:
-  version "29.5.11"
-  resolved "https://registry.yarnpkg.com/intl-tel-input/-/intl-tel-input-29.5.11.tgz#c5c9805645999e48efec77152af238b90730a619"
-  integrity sha512-GDymCysyoEfDmY1iWGtQgL4n3omkTqf5BwnNgWl1YCxrOVtnKCVHUzKPTIuCZG2UQBIxB/jN4ydZa0WFMBj7CA==
+intl-tel-input@29.5.12:
+  version "29.5.12"
+  resolved "https://registry.yarnpkg.com/intl-tel-input/-/intl-tel-input-29.5.12.tgz#8710a452bfdaf9888bac8b20548604c997c1af83"
+  integrity sha512-9Q6qa//byX4fpNbVy2o54SCLjYG+V4a4FCxK6x32PPy8tJFBoGYjVxFg7maTJP9FAMBm8Hl3en7/ZAB6CJYtgw==
 
 ip-address@^9.0.5:
   version "9.0.5"
